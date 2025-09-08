@@ -1,0 +1,27 @@
+.navbar-brand img {
+    width: 110%;
+    height: 3rem;
+}
+
+.active{
+text-decoration: underline;
+font-weight: 600;
+}
+
+.card {
+  height: 100%; /* fa sì che occupino tutta l’altezza disponibile */
+  display: flex;
+  flex-direction: column;
+}
+
+.card-img-top {
+  object-fit: cover; /* adatta l’immagine */
+  height: 200px;     /* altezza fissa per le immagini */
+}
+
+.card-body {
+  flex-grow: 1;      /* spinge il contenuto a occupare lo spazio rimanente */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* titolo in alto, bottone in basso */
+}

@@ -1,22 +1,21 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+
+import DefaultLayout from "./layouts/DefaultLayout";
+import Homepage from "./pages/HomePage";
+import DetailsPage from "./pages/DetailsPage";
 
 function App() {
-  const [count, setCount] = useState(0)
-
-const handleCount = () =>{
-  setCount(count + 1);
-}
-
-  return (
- <>
- <div className='container'>
- <h1 className='text-center'> Sono la home</h1>
- <button onClick={handleCount} className='btn btn-primary'>{count}</button>
- </div>
- </>
-  )
+ return (
+    <BrowserRouter>
+      <Routes>
+        <Route element={<DefaultLayout />}>
+          <Route path="/" element={<Homepage />} />
+         <Route path="/:id" element={<DetailsPage />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  );
 }
 
 export default App
